@@ -49,6 +49,23 @@ I have attempted to explain the mathematical intuition behind most components us
 - Best F1 Score: 0.13
 - Best Threshold: 0.49
 
+# Comparison Table
+
+| Model Description | Loss Function | Optimizer | Initialization | F1 Score | Notes |
+| :--- | :--- | :--- | :--- | :---: | :--- |
+| **Experimental Model** | CrossEntropy | SGD | Random | - | |
+| **Model Exp 1** | Weighted CrossEntropy | SGD | He Init | 0.07 | |
+| **Model Exp 2** | Weighted CrossEntropy | SGD | He Init | - | |
+| **Model Exp 3** | Weighted CrossEntropy | SGD | He Init | 0.01 | |
+| **Model Focal** | Focal Loss | SGD | He Init | 0.08 | |
+| **Model Focal (Adam)** | Focal Loss | **Adam** | He Init | **0.13** | **Best Model** |
+
+# Key Insights
+
+* **Optimizer Impact:** Switching from **SGD** to **Adam** in the final experiment resulted in a significant performance boost, achieving the highest F1 score of **0.13**.
+* **Loss Functions:** Weighted CrossEntropy and Focal Loss were implemented to address data challenges, with Focal Loss showing the most promise when paired with the right optimizer.
+* **Initialization:** Moving from Random to **He Initialization** helped stabilized training across all experimental and focal versions.
+
 # Key Learnings:
 
 This notebook was not solely focused on maximizing F1 score. Instead, it was designed as a learning exercise to deeply understand the mathematical and algorithmic foundations of neural networks.
