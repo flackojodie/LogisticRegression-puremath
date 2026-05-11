@@ -1,2 +1,67 @@
-# LogisticRegression-puremath
-Neural network from scratch using numpy and autograd with experiments on loss functions, optimizers, imbalance handling
+# Logistic Regression / Neural Network from Scratch (PureMath Series)
+
+A neural network built entirely from scratch using NumPy and autograd, with experiments on optimizers, loss functions, and class imbalance handling.
+This project is part of my puremath series, where I aim to deepen my understanding of machine learning from a mathematical perspective
+
+The dataset used contains digital exposure parameters and a binary label indicating presence or absence of depression. The model predicts whether a person shows signs of depression based on these features.
+
+This notebook is focused on my personal growth in AI/ML. The goal is not only performance optimization, but also:
+- understanding the mathematical foundations of ML algorithms
+- deriving and implementing key functions from scratch
+- exploring how and why these methods were developed
+
+I have attempted to explain the mathematical intuition behind most components used in this model and tried to prove all the mathematics I have used, what I havent understood is omitted from this notebook, and i have tried to give an alternate explaination to the same or I have just marked it was "im not sure".
+
+# Features of the Model
+- Full neural network implementation from scratch (NumPy + autograd)
+- Complete backpropagation implementation
+- Multiple activation functions:
+    - Sigmoid
+    - ReLU
+    - Tanh
+- Optimization techniques:
+  - SGD
+  - Adam (RMSProp + Momentum / EWMA)
+- Loss functions:
+  - Crossentropy
+  - Weighted Crossentropy
+  - Focal Loss Crossentropy
+- He/Kaiming initialization
+- Custom evaluation metrics:
+  - Precision
+  - Recall
+  - F1 Score
+  - Threshold tuning
+
+# Dataset Fatures
+- Highly imbalanced dataset (1139 non-depressed samples vs 31 depressed samples in ``` X_train ```)
+- Binary classification problem
+- Severe class imbalance significantly affects performance metrics
+
+# Experiments Performed
+- Baseline experimental model (logic validation)
+- Weighted BCE + He initialization + Tanh + SGD
+- Weighted BCE + He initialization + ReLU + SGD
+- Focal Loss + He initialization + ReLU + SGD
+- Focal Loss + He initialization + ReLU + Adam (best performance)
+
+# Final Results
+- Best F1 Score: 0.13
+- Best Threshold: 0.49
+
+# Key Learnings:
+
+This notebook was not solely focused on maximizing F1 score. Instead, it was designed as a learning exercise to deeply understand the mathematical and algorithmic foundations of neural networks.
+
+Through this project, I explored how different design choices affect learning behavior, especially under extreme class imbalance.
+
+# Future Improvements:
+- Experiment with tree-based models (Random Forest / XGBoost)
+- Hyperparameter tuning (not yet explored)
+- Deeper neural network architectures
+- Regularization techniques (Dropout, L2)
+- Better handling of class imbalance (Feature engineering)
+
+# Final Note
+
+This project is part of an ongoing learning journey in machine learning and mathematical AI foundations. The focus is on understanding, experimentation, andimprovement rather than achieving state-of-the-art performance.
