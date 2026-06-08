@@ -33,7 +33,7 @@ I have attempted to explain the mathematical intuition behind most components us
   - F1 Score
   - Threshold tuning
 
-# Dataset Fatures
+# Dataset Features
 - Highly imbalanced dataset (1139 non-depressed samples vs 31 depressed samples in ``` X_train ```)
 - Binary classification problem
 - Severe class imbalance significantly affects performance metrics
